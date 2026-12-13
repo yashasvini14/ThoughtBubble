@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "ThoughtBubble — Your Knowledge. Connected. Understood.",
   description:
     "A minimal, source-grounded AI research workspace for PDFs, audio, YouTube lectures, web sources, and two-speaker AI podcasts.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({

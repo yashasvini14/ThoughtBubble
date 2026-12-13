@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#000000"/>
+
+  <!-- Cloud body composed of smooth, balanced circular puffs -->
+  <g fill="#FFFFFF">
+    <rect x="20" y="52" width="88" height="28" rx="14"/>
+    <circle cx="38" cy="50" r="16"/>
+    <circle cx="62" cy="40" r="21"/>
+    <circle cx="86" cy="49" r="15"/>
+  </g>
+
+  <!-- Trailing thought bubbles -->
+  <circle cx="35" cy="91" r="6.5" fill="#FFFFFF"/>
+  <circle cx="24" cy="103" r="4" fill="#FFFFFF"/>
+
+  <!-- Crisp 4-point AI spark inside the cloud -->
+  <path
+    d="M63 40Q63.8 52.2 76 53Q63.8 53.8 63 66Q62.2 53.8 50 53Q62.2 52.2 63 40Z"
+    fill="#000000"
+  />
+</svg>
